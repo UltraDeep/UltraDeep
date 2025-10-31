@@ -78,7 +78,7 @@
     </div>
     <div align="center" dir="auto">
         <a href="https://www.tiktok.com/@ultradeep3" rel="nofollow">
-            <img src="https://tvetpapers.co.za/assets/images/tiktok.png" width="40" height="40" alt="tiktok logo"
+            <img src="https://tvetpapers.co.za/assets/images/tiktok3.png" width="40" height="40" alt="tiktok logo"
                 style="max-width: 100%;">
         </a>
         <a href="https://www.youtube.com/c/UltraDeepMultimedia" rel="nofollow">
