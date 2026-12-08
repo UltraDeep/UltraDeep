@@ -12,19 +12,20 @@
     Find your next study resource with Ultra-Deep.
 </p>
 
-<h3 align="center">📚 TVETPapers.co.za</h3>
-
-<p align="center">
-    Explore TVET papers and study resources to support your preparation.<br><br>
-    <a href="https://tvetpapers.co.za/"><img src="https://img.shields.io/badge/Visit_TVETPapers.co.za-1565C0?style=for-the-badge" alt="Visit TVETPapers.co.za"></a>
-</p>
-
-<h3 align="center">🌐 UltraDeep.co.za</h3>
-
-<p align="center">
-    Discover educational papers and resources from Ultra-Deep.<br><br>
-    <a href="https://ultradeep.co.za/"><img src="https://img.shields.io/badge/Visit_UltraDeep.co.za-00875A?style=for-the-badge" alt="Visit UltraDeep.co.za"></a>
-</p>
+<table align="center">
+    <tr>
+        <td align="center" width="50%">
+            <h3>📚 TVETPapers.co.za</h3>
+            <p>Explore TVET papers and study resources<br>to support your preparation.</p>
+            <a href="https://tvetpapers.co.za/"><img src="https://img.shields.io/badge/Visit_TVETPapers.co.za-1565C0?style=for-the-badge" alt="Visit TVETPapers.co.za"></a>
+        </td>
+        <td align="center" width="50%">
+            <h3>🌐 UltraDeep.co.za</h3>
+            <p>Discover educational papers and resources<br>from Ultra-Deep.</p>
+            <a href="https://ultradeep.co.za/"><img src="https://img.shields.io/badge/Visit_UltraDeep.co.za-00875A?style=for-the-badge" alt="Visit UltraDeep.co.za"></a>
+        </td>
+    </tr>
+</table>
 
 <h2 align="center">💻 Tech Stack</h2>
 
@@ -66,12 +67,14 @@
     <a href="mailto:ultradeepmultimedia@gmail.com"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="Email"></a>
 </p>
 
-<h2 align="center">📊 GitHub Stats. Well, sort of 😂</h2>
+<h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
-    <a href="https://github.com/UltraDeep"><img src="https://github-readme-stats.vercel.app/api?username=UltraDeep&amp;show_icons=true&amp;hide_border=true&amp;theme=transparent" alt="UltraDeep GitHub statistics"></a>
+    <img src="https://img.shields.io/github/followers/UltraDeep?style=for-the-badge&amp;label=Followers&amp;color=2563EB&amp;labelColor=172554&amp;logo=github&amp;logoColor=white" alt="GitHub followers">&nbsp;
+    <img src="https://img.shields.io/github/stars/UltraDeep?style=for-the-badge&amp;label=Stars&amp;color=F59E0B&amp;labelColor=78350F&amp;logo=github&amp;logoColor=white" alt="GitHub stars">&nbsp;
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FUltraDeep&amp;query=%24.public_repos&amp;label=Public%20repos&amp;style=for-the-badge&amp;color=10B981&amp;labelColor=064E3B&amp;logo=github&amp;logoColor=white" alt="Public GitHub repositories">
 </p>
 
 <p align="center">
-    <img src="https://komarev.com/ghpvc/?username=UltraDeep&amp;style=flat-square&amp;color=1565c0" alt="UltraDeep profile views">
+    <img src="https://komarev.com/ghpvc/?username=UltraDeep&amp;style=for-the-badge&amp;color=7c3aed" alt="UltraDeep profile views">
 </p>
