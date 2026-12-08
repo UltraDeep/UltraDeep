@@ -67,26 +67,12 @@
     <a href="mailto:ultradeepmultimedia@gmail.com"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="Email"></a>
 </p>
 
-<h2 align="center">📊 GitHub Contributions</h2>
-
-<table align="center">
-    <tr>
-        <td align="center">
-            <h3>🟩 A year of building with Ultra-Deep</h3>
-            <p>Daily GitHub contributions</p>
-            <img src="https://ghchart.rshah.org/UltraDeep" alt="UltraDeep contribution calendar — daily activity shown as green squares" width="760">
-            <br><br>
-            <img src="https://streak-stats.demolab.com/?user=UltraDeep&amp;theme=dark&amp;background=0D1117&amp;ring=39D353&amp;fire=FFB347&amp;currStreakLabel=39D353&amp;sideLabels=58A6FF&amp;border=30363D" alt="UltraDeep total contributions, current streak and longest streak" width="600">
-            <p>Activity includes qualifying commits and other GitHub contributions.</p>
-        </td>
-    </tr>
-</table>
+<h2 align="center">📊 GitHub Stats</h2>
 
 <p align="center">
-    Powered by <a href="https://github.com/2016rshah/githubchart-api">GitHub Chart API</a> and
-    <a href="https://github.com/DenverCoder1/github-readme-streak-stats">GitHub Readme Streak Stats</a>.
+    <img src="https://github-stats-extended.vercel.app/api?username=UltraDeep&amp;show_icons=true&amp;theme=github_dark&amp;count_private=false&amp;disable_animations=true" alt="UltraDeep public GitHub statistics: stars, commits, pull requests, issues and contributions" width="600">
 </p>
 
 <p align="center">
-    <img src="https://komarev.com/ghpvc/?username=UltraDeep&amp;style=flat-square&amp;color=7c3aed" alt="UltraDeep profile views">
+    Generated with <a href="https://github.com/stats-organization/github-stats-extended">GitHub Stats Extended</a>.
 </p>
