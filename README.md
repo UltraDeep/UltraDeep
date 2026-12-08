@@ -1,48 +1,107 @@
-# Hello World 👋
+</article>
+<article class="markdown-body entry-content container-lg f5" itemprop="text">
+    <h1 align="center" id="user-content-hey--whats-up" dir="auto">Hello
+        World 👋
+    </h1>
+    <p align="center" dir="auto">At Ultra-Deep we develop👨‍💻 apps to help people such as educational apps, all of our
+        apps are
+        free, lightweight and can be used offline📶 Our apps are listed in Play Store, App Store(iOS and MacOS),
+        Microsoft
+        App Store and Huawei AppGallery</p>
+    <h3 dir="auto"></h3>
+    <h2 align="center" id="user-content--tech-stack" dir="auto">💻 Tech
+        Stack</h2>
+    <div align="center">
+        <a href="https://getbootstrap.com/docs/3.4/javascript/" target="_blank"><img style="margin: 10px"
+                src="https://profilinator.rishav.dev/skills-assets/bootstrap-plain.svg" alt="Bootstrap"
+                height="25" /></a>
+        <a href="https://www.w3schools.com/css/" target="_blank"><img style="margin: 10px"
+                src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3"
+                height="25" /></a>
+        <a href="https://en.wikipedia.org/wiki/HTML5" target="_blank"><img style="margin: 10px"
+                src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5"
+                height="25" /></a>
+        <a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px"
+                src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript"
+                height="25" /></a>
+        <a href="https://www.cprogramming.com/" target="_blank"><img style="margin: 10px"
+                src="https://profilinator.rishav.dev/skills-assets/c-original.svg" alt="C" height="25" /></a>
+        <a href="https://www.php.net/" target="_blank"><img style="margin: 10px"
+                src="https://profilinator.rishav.dev/skills-assets/php-original.svg" alt="PHP" height="25" /></a>
+        <a href="https://www.mysql.com/" target="_blank"><img style="margin: 10px"
+                src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL"
+                height="25" /></a>
+        <a href="https://www.python.org/" target="_blank"><img style="margin: 10px"
+                src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="25" /></a>
+        <a href="https://github.com/" target="_blank"><img style="margin: 10px"
+                src="https://profilinator.rishav.dev/skills-assets/git-scm-icon.svg" alt="Git" height="25" /></a>
+        <a href="https://www.rabbitmq.com/" target="_blank"><img style="margin: 10px"
+                src="https://profilinator.rishav.dev/skills-assets/rabbitmq-icon.svg" alt="RabbitMQ" height="25" /></a>
+        <a href="https://wordpress.com/" target="_blank"><img style="margin: 10px"
+                src="https://profilinator.rishav.dev/skills-assets/wordpress.png" alt="WordPress" height="25" /></a>
+        <a href="https://dart.dev/" target="_blank"><img style="margin: 10px"
+                src="https://profilinator.rishav.dev/skills-assets/dartlang-icon.svg" alt="Dart" height="25" /></a>
+        <a href="https://mui.com/" target="_blank"><img style="margin: 10px"
+                src="https://profilinator.rishav.dev/skills-assets/mui.png" alt="Material UI" height="25" /></a>
+        <a href="https://www.java.com/" target="_blank"><img style="margin: 10px"
+                src="https://profilinator.rishav.dev/skills-assets/java-original-wordmark.svg" alt="Java"
+                height="25" /></a>
+        <a href="https://kotlinlang.org/" target="_blank"><img style="margin: 10px"
+                src="https://profilinator.rishav.dev/skills-assets/kotlinlang-icon.svg" alt="Kotlin" height="25" /></a>
+        <a href="https://www.adobe.com/in/products/photoshop.html" target="_blank"><img style="margin: 10px"
+                src="https://profilinator.rishav.dev/skills-assets/photoshop-plain.svg" alt="Photoshop"
+                height="25" /></a>
+        <a href="https://www.android.com/intl/en_in/" target="_blank"><img style="margin: 10px"
+                src="https://profilinator.rishav.dev/skills-assets/android-original-wordmark.svg" alt="Android"
+                height="25" /></a>
+        <a href="https://flutter.dev/" target="_blank"><img style="margin: 10px"
+                src="https://profilinator.rishav.dev/skills-assets/flutterio-icon.svg" alt="Flutter" height="25" /></a>
+        <a href="https://www.apachefriends.org/" target="_blank"><img style="margin: 10px"
+                src="https://profilinator.rishav.dev/skills-assets/xampp.png" alt="XAMPP" height="25" /></a>
+        <a href="https://firebase.google.com/" target="_blank"><img style="margin: 10px"
+                src="https://profilinator.rishav.dev/skills-assets/firebase.png" alt="Firebase" height="25" /></a>
+    </div>
+    <h2 align="center" id="user-content--my-socials" dir="auto">🌐 Follow us</h2>
+    <div align="center">
+        <a href="https://www.facebook.com/https://www.facebook.com/ultradeepmultimedia/" target="_blank">
+            <img src=https://img.shields.io/badge/facebook-%232E87FB.svg?&style=for-the-badge&logo=facebook&logoColor=white
+                alt=facebook style="margin-bottom: 5px;" />
+        </a>
+        <a href="https://github.com/UltraDeep" target="_blank">
+            <img src=https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white
+                alt=github style="margin-bottom: 5px;" />
+        </a>
+        <a href="https://www.youtube.com/c/UltraDeepMultimedia" target="_blank">
+            <img src=https://img.shields.io/badge/youtube-%23EE4831.svg?&style=for-the-badge&logo=youtube&logoColor=white
+                alt=youtube style="margin-bottom: 5px;" />
+        </a>
+    </div>
+    <div align="center" dir="auto">
+        <a href="https://www.tiktok.com/@ultradeep3" rel="nofollow">
+            <img src="https://tvetpapers.co.za/assets/images/tiktok3.png" width="40" height="40" alt="tiktok logo"
+                style="max-width: 100%;">
+        </a>
+        <a href="https://www.youtube.com/c/UltraDeepMultimedia" rel="nofollow">
+            <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg"
+                width="52" height="40" alt="youtube logo" style="max-width: 100%;">
+        </a>
+        <a href="https://t.me/+C2VHUG7AnUQzNTE0" rel="nofollow">
+            <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/telegram/default.svg"
+                width="52" height="40" alt="telegram logo" style="max-width: 100%;">
+        </a>
+        <a href="mailto:ultradeepmultimedia@gmail.com" rel="nofollow">
+            <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg"
+                width="52" height="40" alt="gmail logo" style="max-width: 100%;">
+        </a>
+    </div>
+    <h2 align="center" id="user-content--github-stats" dir="auto">GitHub Stats. Well, sort of 😂</h2>
+    <div align="center"><img
+            src="https://github-readme-stats.vercel.app/api?username=UltraDeep&show_icons=true&count_private=true&hide_border=true&theme=highcontrast"
+            align="center" />
+    </div>
+    <br>
+    <div align="center">
+        <img src="https://komarev.com/ghpvc/?username=UltraDeep&&style=flat-square" align="center" />
+    </div>
 
-At Ultra-Deep, we develop apps that help people learn. Our apps are free, lightweight and support offline use. Find us on Google Play, the App Store for iOS and macOS, Microsoft Store and Huawei AppGallery.
-
-## 🌍 Explore our websites
-
-| TVET Papers | Ultra-Deep |
-| :--- | :--- |
-| TVET papers and study resources to support your preparation. | Educational papers and resources from Ultra-Deep. |
-| [![Visit TVET Papers](https://img.shields.io/badge/TVETPapers.co.za-Visit_website-1565C0?style=for-the-badge&logo=googlescholar&logoColor=white)](https://tvetpapers.co.za/) | [![Visit Ultra-Deep](https://img.shields.io/badge/UltraDeep.co.za-Visit_website-00875A?style=for-the-badge&logo=googlescholar&logoColor=white)](https://ultradeep.co.za/) |
-
-## 💻 Tech Stack
-
-[![Bootstrap](https://img.shields.io/badge/Bootstrap-172033?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/docs/3.4/javascript/)
-[![CSS3](https://img.shields.io/badge/CSS3-172033?style=for-the-badge&logo=css&logoColor=white)](https://www.w3schools.com/css/)
-[![HTML5](https://img.shields.io/badge/HTML5-172033?style=for-the-badge&logo=html5&logoColor=white)](https://en.wikipedia.org/wiki/HTML5)
-[![JavaScript](https://img.shields.io/badge/JavaScript-172033?style=for-the-badge&logo=javascript&logoColor=white)](https://www.javascript.com/)
-[![C](https://img.shields.io/badge/C-172033?style=for-the-badge&logo=c&logoColor=white)](https://www.cprogramming.com/)
-[![PHP](https://img.shields.io/badge/PHP-172033?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/)
-[![MySQL](https://img.shields.io/badge/MySQL-172033?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
-[![Python](https://img.shields.io/badge/Python-172033?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Git](https://img.shields.io/badge/Git-172033?style=for-the-badge&logo=git&logoColor=white)](https://github.com/)
-[![RabbitMQ](https://img.shields.io/badge/RabbitMQ-172033?style=for-the-badge&logo=rabbitmq&logoColor=white)](https://www.rabbitmq.com/)
-[![WordPress](https://img.shields.io/badge/WordPress-172033?style=for-the-badge&logo=wordpress&logoColor=white)](https://wordpress.com/)
-[![Dart](https://img.shields.io/badge/Dart-172033?style=for-the-badge&logo=dart&logoColor=white)](https://dart.dev/)
-[![Material UI](https://img.shields.io/badge/Material%20UI-172033?style=for-the-badge&logo=mui&logoColor=white)](https://mui.com/)
-[![Java](https://img.shields.io/badge/Java-172033?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
-[![Kotlin](https://img.shields.io/badge/Kotlin-172033?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
-[![Photoshop](https://img.shields.io/badge/Photoshop-172033?style=for-the-badge&logo=adobephotoshop&logoColor=white)](https://www.adobe.com/in/products/photoshop.html)
-[![Android](https://img.shields.io/badge/Android-172033?style=for-the-badge&logo=android&logoColor=white)](https://www.android.com/intl/en_in/)
-[![Flutter](https://img.shields.io/badge/Flutter-172033?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev/)
-[![XAMPP](https://img.shields.io/badge/XAMPP-172033?style=for-the-badge&logo=xampp&logoColor=white)](https://www.apachefriends.org/)
-[![Firebase](https://img.shields.io/badge/Firebase-172033?style=for-the-badge&logo=firebase&logoColor=white)](https://firebase.google.com/)
-
-## 🌐 Follow us
-
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/ultradeepmultimedia/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/UltraDeep)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/c/UltraDeepMultimedia)
-[![TikTok](https://img.shields.io/badge/TikTok-111111?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@ultradeep3)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+C2VHUG7AnUQzNTE0)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ultradeepmultimedia@gmail.com)
-
-## 📊 GitHub Stats. Well, sort of 😂
-
-[![UltraDeep GitHub statistics](https://github-readme-stats.vercel.app/api?username=UltraDeep&show_icons=true&hide_border=true&theme=transparent)](https://github.com/UltraDeep)
-
-![UltraDeep profile views](https://komarev.com/ghpvc/?username=UltraDeep&style=flat-square&color=1565c0)
+</article>
