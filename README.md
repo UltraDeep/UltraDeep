@@ -67,14 +67,26 @@
     <a href="mailto:ultradeepmultimedia@gmail.com"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="Email"></a>
 </p>
 
-<h2 align="center">📊 GitHub Stats</h2>
+<h2 align="center">📊 GitHub Contributions</h2>
+
+<table align="center">
+    <tr>
+        <td align="center">
+            <h3>🟩 A year of building with Ultra-Deep</h3>
+            <p>Daily GitHub contributions</p>
+            <img src="https://ghchart.rshah.org/UltraDeep" alt="UltraDeep contribution calendar — daily activity shown as green squares" width="760">
+            <br><br>
+            <img src="https://streak-stats.demolab.com/?user=UltraDeep&amp;theme=dark&amp;background=0D1117&amp;ring=39D353&amp;fire=FFB347&amp;currStreakLabel=39D353&amp;sideLabels=58A6FF&amp;border=30363D" alt="UltraDeep total contributions, current streak and longest streak" width="600">
+            <p>Activity includes qualifying commits and other GitHub contributions.</p>
+        </td>
+    </tr>
+</table>
 
 <p align="center">
-    <img src="https://img.shields.io/github/followers/UltraDeep?style=for-the-badge&amp;label=Followers&amp;color=2563EB&amp;labelColor=172554&amp;logo=github&amp;logoColor=white" alt="GitHub followers">&nbsp;
-    <img src="https://img.shields.io/github/stars/UltraDeep?style=for-the-badge&amp;label=Stars&amp;color=F59E0B&amp;labelColor=78350F&amp;logo=github&amp;logoColor=white" alt="GitHub stars">&nbsp;
-    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FUltraDeep&amp;query=%24.public_repos&amp;label=Public%20repos&amp;style=for-the-badge&amp;color=10B981&amp;labelColor=064E3B&amp;logo=github&amp;logoColor=white" alt="Public GitHub repositories">
+    Powered by <a href="https://github.com/2016rshah/githubchart-api">GitHub Chart API</a> and
+    <a href="https://github.com/DenverCoder1/github-readme-streak-stats">GitHub Readme Streak Stats</a>.
 </p>
 
 <p align="center">
-    <img src="https://komarev.com/ghpvc/?username=UltraDeep&amp;style=for-the-badge&amp;color=7c3aed" alt="UltraDeep profile views">
+    <img src="https://komarev.com/ghpvc/?username=UltraDeep&amp;style=flat-square&amp;color=7c3aed" alt="UltraDeep profile views">
 </p>
